@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Eats - Advantages & Recipes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        body { font-family: 'Arial', sans-serif; }
+        .section { min-height: 100vh; padding: 2rem; }
+        #three-container { position: relative; height: 50vh; width: 100%; background: #f0f0f0; }
+        nav { background-color: rgba(0,0,0,0.8); position: fixed; top: 0; width: 100%; z-index: 100; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body class="bg-green-50">
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center p-4 text-white">
+        <h1 class="text-2xl font-bold">Healthy Eats</h1>
+        <ul class="flex space-x-4">
+            <li><a href="#home" onclick="showSection('home')">Home</a></li>
+            <li><a href="#benefits" onclick="showSection('benefits')">Benefits</a></li>
+            <li><a href="#recipes" onclick="showSection('recipes')">Recipes</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section bg-gradient-to-br from-green-300 to-yellow-300">
+        <div class="text-center pt-16">
+            <h2 class="text-4xl font-bold mb-4 text-green-800">Discover the Power of Healthy Food</h2>
+            <p class="text-lg mb-8">Explore the advantages, recipes, and enjoy our 3D "Abeer" animation below!</p>
+            <!-- 3D Animation Container -->
+            <div id="three-container"></div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section bg-white hidden">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-center text-green-800">Advantages of Healthy Food</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-green-100 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Boosts Energy Levels</h3>
+                    <p>Nutrient-rich foods provide sustained energy without crashes, helping you stay active throughout the day. Vitamins and minerals from fresh fruits and vegetables support optimal body function.</p>
+                </div>
+                <div class="bg-green-100 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Improves Mental Health</h3>
+                    <p>Healthy diets rich in omega-3s and antioxidants can reduce stress, enhance mood, and protect against cognitive decline. A balanced intake promotes better sleep and focus.</p>
+                </div>
+                <div class="bg-green-100 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Prevents Diseases</h3>
+                    <p>Incorporating lean proteins, whole grains, and low-fat dairy helps prevent heart disease, diabetes, and certain cancers by maintaining a healthy weight and cholesterol levels.</p>
+                </div>
+                <div class="bg-green-100 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Enhances Immunity</h3>
+                    <p>Foods high in vitamin C, antioxidants, and probiotics strengthen your immune system, making you more resistant to infections and illnesses.</p>
+                </div>
+            </div>
+            <div class="mt-8">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3143cd7f-e383-4cc9-a75f-dd79329ea2f7.png" alt="Vibrant assortment of fresh vegetables, fruits, nuts, and grains arranged on a wooden kitchen counter with natural light casting soft shadows, emphasizing health and vitality in a modern, clean home setting" class="w-full rounded-lg shadow-lg" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" class="section bg-green-50 hidden">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-center text-green-800">Healthy Food Recipes</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Recipe 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/060b0e99-be77-4ea5-8d82-0c5b294b830a.png" alt="Crisp green salad with mixed leafy greens, cherry tomatoes, cucumber slices, avocado wedges, and a light vinaigrette dressing on a white plate" class="w-full mb-4 rounded-lg" />
+                    <h3 class="text-2xl font-semibold mb-2">Avocado Salad</h3>
+                    <p class="mb-4"><strong>Ingredients:</strong> Avocado, mixed greens, tomatoes, cucumber, olive oil.</p>
+                    <p class="mb-4"><strong>Instructions:</strong> Slice and chop veggies, toss with dressing. Serve chilled.</p>
+                    <p><strong>Nutritional Info:</strong> Low calorie, high fiber, rich in healthy fats.</p>
+                </div>
+                <!-- Recipe 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4be5f661-b78a-4a87-928f-c36f6ae9da9a.png" alt="Steaming bowl of quinoa soup with carrots, spinach, tofu chunks, ginger, and herbs floating in clear broth" class="w-full mb-4 rounded-lg" />
+                    <h3 class="text-2xl font-semibold mb-2">Quinoa Stir-Fry</h3>
+                    <p class="mb-4"><strong>Ingredients:</strong> Quinoa, broccoli, carrots, tofu, soy sauce.</p>
+                    <p class="mb-4"><strong>Instructions:</strong> Cook quinoa. Saut veggies and tofu, mix all.</p>
+                    <p><strong>Nutritional Info:</strong> High protein, gluten-free, packed with antioxidants.</p>
+                </div>
+                <!-- Recipe 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f7203e62-8ab1-4028-9350-c0dfcba1ed71.png" alt="Smooth green smoothie in a glass cup topped with chia seeds, mint leaves, and a straw, beside fresh kiwi and spinach" class="w-full mb-4 rounded-lg" />
+                    <h3 class="text-2xl font-semibold mb-2">Green Smoothie</h3>
+                    <p class="mb-4"><strong>Ingredients:</strong> Spinach, banana, kiwi, yogurt, honey.</p>
+                    <p class="mb-4"><strong>Instructions:</strong> Blend all ingredients until smooth. Chill and serve.</p>
+                    <p><strong>Nutritional Info:</strong> Rich in vitamins, aids digestion, quick energy boost.</p>
+                </div>
+                <!-- Recipe 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e153f9a6-c57e-4dba-b369-34d35b0d2129.png" alt="Grilled chicken breast with steamed broccoli, sweet potato, and a lemon wedge on a plate" class="w-full mb-4 rounded-lg" />
+                    <h3 class="text-2xl font-semibold mb-2">Grilled Chicken Bowl</h3>
+                    <p class="mb-4"><strong>Ingredients:</strong> Chicken breast, broccoli, sweet potato, herbs.</p>
+                    <p class="mb-4"><strong>Instructions:</strong> Grill chicken and veggies. Arrange in bowl.</p>
+                    <p><strong>Nutritional Info:</strong> Lean protein, vitamins A and C, supports weight management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Function to show sections like pages
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.add('hidden'));
+            document.getElementById(sectionId).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        // 3D Animation Setup
+        let scene, camera, renderer, cube;
+
+        function init() {
+            scene = new THREE.Scene();
+            camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            renderer = new THREE.WebGLRenderer({ alpha: true });
+            renderer.setSize(document.getElementById('three-container').clientWidth, document.getElementById('three-container').clientHeight);
+            document.getElementById('three-container').appendChild(renderer.domElement);
+
+            // Create a cube as food-like 3D object (abeer simulation)
+            const geometry = new THREE.BoxGeometry(2, 2, 2);
+            const texture = new THREE.TextureLoader().load('https://threejs.org/examples/textures/crate.gif'); // Placeholder texture
+            const material = new THREE.MeshBasicMaterial({ map: texture });
+            cube = new THREE.Mesh(geometry, material);
+            scene.add(cube);
+
+            camera.position.z = 5;
+            animate();
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            cube.rotation.x += 0.01;
+            cube.rotation.y += 0.01;
+            renderer.render(scene, camera);
+        }
+
+        window.onload = function() {
+            init();
+        };
+    </script>
+</body>
+</html>
+</content>
+</create_file>
